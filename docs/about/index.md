@@ -8,7 +8,7 @@
 
 本项目以“手册、案例数据库与数据分析”为建设方向，当前先提供申请指南与 2025 届原始案例。我们希望用同学们亲历的准备、申请和选择过程，为后来者提供参考，也欢迎大家继续补充与完善。
 
-项目仓库：[newuseres/hust-cs-feiyue-2025](https://github.com/newuseres/hust-cs-feiyue-2025)。网站采用 VitePress 构建，计划通过 GitHub Pages 免费发布。
+项目仓库：[newuseres/hust-cs-feiyue-2025](https://github.com/newuseres/hust-cs-feiyue-2025)。网站采用 VitePress 构建，通过 GitHub Pages 免费发布。
 
 ## 如何贡献
 

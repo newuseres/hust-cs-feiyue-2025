@@ -42,7 +42,7 @@ CSV 导入脚本仅供一次性补充**尚不存在**的页面，已有文件一
 
 VitePress 已设置 `base: '/hust-cs-feiyue-2025/'`。若以后更改仓库名，需要同步修改配置及 README 中的网址。默认不购买域名，不建立后端服务。
 
-本版本已经准备工作流，不代表远端已启用 Pages 或网站已上线。
+目标仓库已启用 GitHub Pages（GitHub Actions 发布来源），`main` 分支更新后自动构建和部署。正式网址：https://newuseres.github.io/hust-cs-feiyue-2025/ 。部署状态可在仓库 Actions 中查看。
 
 ## 依赖说明
 
