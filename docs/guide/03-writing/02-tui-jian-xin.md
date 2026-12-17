@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 推荐信](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/tui-jian-xin)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 推荐信
 
 #### 推荐信（Reference Letter / Letter of Recommendation）
@@ -98,4 +94,8 @@ UCSD的PS要求算是较为详细的，并非所有学校都会给出如此具�
 
 **硕士项目的推荐信**
 
-硕士项目的推荐信从内容上说，可能更偏向于从一个全面的角度展示你很强学习能力、活泼的的思维、足以完成学业的坚持和耐心等等。 从作用和结果的角度来说，对于硕士申请，如果你有来自“牛校”或者“牛人”的推荐信，也会为申请添色不少。“牛推”——来自领域内知名教授的推荐性，或者“强推”——对申请人评价极高的推荐信至关重要。而硕士申请者由于可能缺乏科研经验以及和推荐人的交往，可以在推荐信上更多表现申请者的品质和学术潜力。  
+硕士项目的推荐信从内容上说，可能更偏向于从一个全面的角度展示你很强学习能力、活泼的的思维、足以完成学业的坚持和耐心等等。 从作用和结果的角度来说，对于硕士申请，如果你有来自“牛校”或者“牛人”的推荐信，也会为申请添色不少。“牛推”——来自领域内知名教授的推荐性，或者“强推”——对申请人评价极高的推荐信至关重要。而硕士申请者由于可能缺乏科研经验以及和推荐人的交往，可以在推荐信上更多表现申请者的品质和学术潜力。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 推荐信](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/tui-jian-xin)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

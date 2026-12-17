@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 大致的时间线](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/da-zhi-de-shi-jian-xian)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 大致的时间线
 
 北美绝大部分项目的申请截止时间在12月15日，少部分项目会提前几天（如Stanford/MIT/UCB/Cornell/Purdue ECE 等会提前到12月1日）或是延长到第二年的1月15日（UBC CS PhD等）。所以，此处建议申请者最晚能在大四上学期的12月前，完成所有相关文件的准备工作。
@@ -64,4 +60,8 @@ TOEFL考试主要考察听力和口语，词汇量要求在8000左右；而GRE�
 
 相比PhD项目，Master项目没有对科研经历提出具体的要求。所以一般而言，不强制Master申请者参与硬核的科研项目中去，其余的准备项目（包括英语和GPA）与PhD无差别。
 
-此处有两点需要特别说明。一是，由于Master项目一般不将科研经历作为评判标准，所以往往更加重视学生的三维（GPA，TOEFL，GRE）。一般博士项目，加权达到90，GRE达到320（3.5作文），TOEFL达到100（口语22）就足够满足绝大多数项目的申请门槛了。但是对于Master项目，三维成绩越高越好。二是，目前越来越多的Master申请者有着不输PhD申请者的科研、实习和交换经历。水涨船高，我们建议有时间和精力的同学，也可以用PhD项目的高标准来要求自己，参与到一些高水平的科研实习中去，让自己的简历更具竞争力。  
+此处有两点需要特别说明。一是，由于Master项目一般不将科研经历作为评判标准，所以往往更加重视学生的三维（GPA，TOEFL，GRE）。一般博士项目，加权达到90，GRE达到320（3.5作文），TOEFL达到100（口语22）就足够满足绝大多数项目的申请门槛了。但是对于Master项目，三维成绩越高越好。二是，目前越来越多的Master申请者有着不输PhD申请者的科研、实习和交换经历。水涨船高，我们建议有时间和精力的同学，也可以用PhD项目的高标准来要求自己，参与到一些高水平的科研实习中去，让自己的简历更具竞争力。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 大致的时间线](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/da-zhi-de-shi-jian-xian)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

@@ -1,71 +1,43 @@
 # 华中科技大学 2025 届计算机方向飞跃手册
 
-VitePress 第一版：申请指南、2025 届原始案例、表格／卡片切换、原文搜索、投稿说明和 2023 版外链。
+这是一份由学生共同整理、面向正在了解和准备留学申请的同学的经验手册。我们希望通过申请指南与真实案例，帮助大家了解申请流程、参考不同背景同学的选择，并找到适合自己的准备方向。
 
-## 本地查看
+手册收录 2025 届计算机方向同学的申请经历、申请结果与经验分享，也整理了选校、文书等申请相关内容。每个人的背景与申请环境不同，欢迎将这些经历作为参考，结合自己的情况作出判断。
 
-需要 Node.js 24 和 npm。
+**[在线阅读飞跃手册](https://newuseres.github.io/hust-cs-feiyue-2025/)** · [2023 版手册](https://hustcsrun.gitbook.io/23fall/)
 
-```sh
-npm ci
-npm run docs:dev
-```
+## 欢迎一起补充
 
-浏览器打开终端给出的 `/hust-cs-feiyue-2025/` 地址。开发服务器仅监听本机。
+欢迎补充 2025 届申请案例、分享申请经验、完善指南，或纠正文字和失效链接。长短皆可，具体的经历、遇到的问题和自己的思考都很有帮助。
 
-生产构建与预览：
+### 补充申请案例
 
-```sh
-npm run docs:build
-npm run check
-npm run docs:preview -- --port 4173
-```
+1. 复制[案例模板](templates/case.md)，保留模板中的字段名称，填写自己的经历。没有内容的字段可以留空。
+2. 在 `docs/applicants/` 中新增一个 `.md` 文件，使用未被占用的案例编号，例如 `2025-021.md`。文件名不要包含姓名或学号。
+3. 提交 Pull Request（PR，合并请求），说明这是新增案例；审核合并后会更新到手册。
 
-打开 `http://127.0.0.1:4173/hust-cs-feiyue-2025/`。预览只服务构建后的静态站点；不要用整个项目目录启动文件服务器，因为其中包含私有原始 CSV。
+请不要填写学号、表单账号等信息。联系方式为选填项，仅在愿意公开时填写；正文中主动填写的姓名与联系方式也会公开展示，请在提交前检查。
 
-## 内容与数据
+### 补充指南或经验文章
 
-**案例唯一来源是 `docs/applicants/*.md`。** 直接修改对应页面即可。生成脚本只读 Markdown，把表格、卡片和搜索需要的索引写入 `data/cases-view.json`（自动生成且被 Git 忽略），不再读取 JSON 生成或覆盖页面。
+在 `docs/guide/` 中新增 `.md` 文件，写上 `# 文章标题` 和正文，再提交 PR 即可。可以分享选校、语言考试、科研实习、文书、面试等方面的经历，也欢迎完善已有文章。
 
-`npm run docs:dev` 支持保存 Markdown 后自动更新详情与案例索引。本地静态预览 `docs:preview` 则需要先重新运行 `npm run docs:build`，新增路由后重启预览服务。
+新增案例和文章会自动加入相应栏目，无需修改网站配置。
 
-CSV 导入脚本仅供一次性补充**尚不存在**的页面，已有文件一律跳过。正常编辑、构建和部署不需要原始 CSV。仅省略问卷专门的姓名、学号和表单账号字段，选填联系方式原样展示；正文与补充里的姓名和联系方式原文保留。`.local` 中是本地备份与历史资料，不上传。
+### 修改已有内容
 
-## 部署到 GitHub Pages
+- 修改自己的案例：找到 `docs/applicants/` 下对应编号的文件，编辑后提交 PR。
+- 纠正文章或链接：直接修改对应文件并提交 PR，或[提交 Issue](https://github.com/newuseres/hust-cs-feiyue-2025/issues/new)，附上页面链接、问题和建议。
+- 不熟悉 GitHub 投稿：也可以先通过 Issue 说明想补充的内容。请不要在公开 Issue 中提交身份核实资料或其他不希望公开的信息。
 
-目标仓库：<https://github.com/newuseres/hust-cs-feiyue-2025>。
-
-1. 只将公开源码、数据、文档和锁文件提交到仓库的 `main` 分支。`.gitignore` 已排除原始 CSV、旧资料目录、`.local`、依赖与构建目录。
-2. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-3. 推送后工作流自动构建并部署；也可以在 Actions 手动运行。PR 只构建和检查，合并到 `main` 才发布。
-4. 部署完成后查看 <https://newuseres.github.io/hust-cs-feiyue-2025/>。
-
-VitePress 已设置 `base: '/hust-cs-feiyue-2025/'`。若以后更改仓库名，需要同步修改配置及 README 中的网址。默认不购买域名，不建立后端服务。
-
-目标仓库已启用 GitHub Pages（GitHub Actions 发布来源），`main` 分支更新后自动构建和部署。正式网址：https://newuseres.github.io/hust-cs-feiyue-2025/ 。部署状态可在仓库 Actions 中查看。
-
-## 依赖说明
-
-使用 VitePress 稳定版 1.6.4。其默认 Vite 5 依赖存在已知开发服务器问题，本项目通过 npm `overrides` 锁定 Vite 6.4.6；Vue 插件支持 Vite 6，需保留锁文件并运行构建检查。预览使用生产静态产物。
+通过 GitHub 网页即可编辑文件并发起 PR，无需在电脑上运行网站。向本仓库贡献时，可先 Fork 仓库，在自己的副本中修改，再发起 PR。
 
 ## 来源与使用
 
-历史手册：<https://hustcsrun.gitbook.io/23fall/>。本版仅包含 2025 届案例。
+感谢所有分享申请经历、参与问卷和帮助整理手册的同学，以及历届手册的作者与维护者。
+
+本版案例来自 2025 届同学的分享；部分申请知识章节整理自 [2023 版手册](https://hustcsrun.gitbook.io/23fall/)，相应 MIT 许可文本见[来源许可](docs/public/licenses/2023-MIT.txt)。旧版案例未收录到本版中。
 
 个人投稿与第三方资料的使用范围分别处理。仓库公开不等同于个人叙述获得了任意转载许可。
 
-## 直接添加 Markdown 内容
-
-新增文章只需放入对应目录，写上 `# 标题` 与正文：
-
-| 内容 | 路径 |
-| --- | --- |
-| 2025 案例 | `docs/applicants/2025-021.md`（使用未占用的文件名） |
-| 申请指南 | `docs/guide/文章名.md` |
-| 关于手册 | `docs/about/文章名.md` |
-
-侧栏在启动／构建时自动扫描 Markdown，子目录成为分组。新增文件后重新运行 `npm run docs:dev`；推送后 Actions 也会自动生成、构建。无需修改导航配置。
-
-新增案例推荐复制 `templates/case.md`，用 `## 原始字段名` 填写内容。构建时自动进入表格、卡片、侧栏和搜索，无需修改 JSON；所有已有与新增案例都直接读取 Markdown，不会被覆盖。`data/cases-view.json` 只是派生索引，不手工编辑。
-
-2023 版原文位于 `docs/guide/2023/basics/` 与 `docs/guide/2023/writing/`，来源与 MIT 许可文本见 `docs/public/licenses/2023-MIT.txt`。只导入知识章节，没有导入旧案例。
+网站的本地运行、构建和部署说明见[开发与部署文档](DEVELOPMENT.md)。

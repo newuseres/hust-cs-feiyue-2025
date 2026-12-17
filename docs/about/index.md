@@ -13,15 +13,15 @@
 
 更多院校飞跃手册与申请资源见[友情链接](/about/friendlinks)。
 
-编委: 罗劲豪 
+编委: 罗劲豪 吴佳黎
 
 ## 如何贡献
 
-欢迎补充 2025 届案例、完善指南或纠正文字和链接。以下说明适用于 GitHub PR 投稿与本地 Markdown 编辑。
+欢迎补充 2025 届或其它案例、完善指南或纠正文字和链接。以下说明适用于 GitHub PR 投稿与本地 Markdown 编辑。暂时继续保留[google forms](https://docs.google.com/forms/d/e/1FAIpQLSdg4PgseIs6PBWHfyR5j2lyJjuZC31PnWPIL-WpFILRecUkOA/viewform?usp=dialog) 表格用于补充填写, 我们会在第一时间添加上最新案例
 
 ### 新增案例
 
-1. 打开[原始字段投稿模板](/about/case-template)，保留字段名称，按原样填写。
+1. 打开[原始字段投稿模板](https://github.com/newuseres/hust-cs-feiyue-2025/blob/main/templates/case.md)，保留字段名称，按原样填写。
 2. 在[GitHub 项目仓库](https://github.com/newuseres/hust-cs-feiyue-2025) Fork 仓库，并添加你的案例内容。
 3. 在 `docs/applicants/` 新增一个 `.md` 文件，例如 `2025-021.md`，粘贴模板并填写原始字段。文件名应唯一，不使用姓名或学号。
 4. 提交 PR。构建时新页面会自动进入左侧个人案例、表格／卡片列表与搜索。无需修改配置或 JSON。

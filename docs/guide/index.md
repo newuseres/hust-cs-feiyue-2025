@@ -21,4 +21,6 @@
 
 本项目为华中科技大学院系支持，学生自发组织的公益项目之一，但其中内容不代表华中科技大学及部门的官方观点。禁止一切商业利用，转载请联系华中科技大学计算机科学与技术学院。编委组完全授权华中科技大学计算机科学与技术学院处理版权事宜。
 
-同时，如果有2025届或其它届的补充需要，暂时继续保留[google forms](https://docs.google.com/forms/d/e/1FAIpQLSdg4PgseIs6PBWHfyR5j2lyJjuZC31PnWPIL-WpFILRecUkOA/viewform?usp=dialog) 表格用于补充填写。或通过 [github PR贡献](http://127.0.0.1:4173/hust-cs-feiyue-2025/about/) 的方式进行补充填写。我们会在看到的第一时间进行补充更新，若有错误或着补充需要，也欢迎在项目仓库 [newuseres/hust-cs-feiyue-2025](https://github.com/newuseres/hust-cs-feiyue-2025) 提交issue或与编委组联系(QQ:947534376, email: jinhaoluo0407@163.com)。
+同时，如果有2025届或其它届的补充需要，以及为该飞跃手册做更新和贡献，请在上方关于界面中查看如何贡献。
+
+编委组联系方式: QQ:947534376, email: : jinhaoluo0407@163.com

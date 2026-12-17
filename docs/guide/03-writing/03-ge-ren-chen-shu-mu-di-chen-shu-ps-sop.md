@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 个人陈述/目的陈述（PS / SOP）](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/ge-ren-chen-shu-mu-di-chen-shu-ps-sop)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 个人陈述/目的陈述（PS / SOP）
 
 ## 概述
@@ -66,3 +62,7 @@ SoP的中间段是展示个人特点的主阵地，内容选择上，要做到�
 * 切忌自吹自擂。有的同学会在SoP里大篇幅地提及自己的加权成绩、英语分数、荣誉证书等等一系列已经在CV里提过的内容。这一方面会造成信息累赘，另一方面会显得你很高傲。
 * 建议不要让“中介”或是淘宝上的代写帮你写SoP，尤其对于博士申请者。中介套用模板的现象极其严重，淘宝也不例外。此外，他们倾向于用华丽的辞藻来掩饰内容的空洞。这样的文章犹如绣花枕头毫无意义，也是委员会最不希望看到的。
 * **如果你还是不清楚应该如何写文书，这里有一些公开的参考文书公益项目**：<https://cs-sop.notion.site/cs-sop/CS-PhD-Statements-of-Purpose-df39955313834889b7ac5411c37b958d>
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 个人陈述/目的陈述（PS / SOP）](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/ge-ren-chen-shu-mu-di-chen-shu-ps-sop)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 简历 (CV/Resume)](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/jian-li-cvresume)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 简历 (CV/Resume)
 
 ## 概述
@@ -43,3 +39,7 @@
 ## 参考
 
 如果不知道如何制作简历，可以在网络上找到一些名校低年级对口方向博士生的简历，参考他们写进去了哪些内容和如何组织。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 简历 (CV/Resume)](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/wen-shu-zhuan-xie/jian-li-cvresume)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

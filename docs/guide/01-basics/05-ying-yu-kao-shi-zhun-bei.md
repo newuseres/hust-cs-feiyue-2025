@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 英语考试准备](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/ying-yu-kao-shi-zhun-bei)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 英语考试准备
 
 ## 英文学习/英文能力提高
@@ -39,3 +35,7 @@
 * 写作模块需要掌握Argument模块的一般技巧，以及较TOEFL更进一步的英文表达能力。考生可以在一定训练之后寻找网上批改。
 * 数学模块近日来难度增加，考生应该先熟悉考试词汇，再多练习减少错误。
 * 应试的经验不胜枚举，编者本着抛砖引玉的想法希望读者可以自己去各个论坛寻找经验。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 英语考试准备](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/ying-yu-kao-shi-zhun-bei)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

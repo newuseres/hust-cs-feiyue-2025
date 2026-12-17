@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 关于中介](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/guan-yu-zhong-jie)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 关于中介
 
 在MS申请过程中，签约中介似乎是一个十分常见的选择。然而对于PhD申请者，本册编委会不推荐中介。中介分为全包型和文书润色型，本节内主要讨论全包型，下文的“中介”未特定指明时表示全包型中介。下面介绍一下签约中介的申请过程便于大家自主思考是否选择在中介的协助下完成申请。
@@ -31,3 +27,7 @@
 * 把握主动权，不要过度依赖中介
 
 对于那些选择签约中介的同学，希望你们还是把申请当成自己的事，既不要过分放心让中介全权控制选校等重大决定（有的机构可能怕签约任务无法达成所以要求你签某些保底校，这个还是得自己考虑保到什么程度），也不要在中介推脱任务时不好意思指出来，毕竟咱们是甲方。既然选择了中介，那我们就利用好中介这个帮手，减轻负担、提高质量，要让自己的精力花在重要的地方上，更要让申请结果对得起家里花的钱。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 关于中介](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/guan-yu-zhong-jie)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

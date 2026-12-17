@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 常用资源汇总](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/chang-yong-zi-yuan-hui-zong)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 常用资源汇总
 
 本节列举一些对申请、科研帮助较大的计算机方向资源，供大家选用。
@@ -62,3 +58,7 @@
 该网站是对网络上顶尖大学的开放课程的收集与汇总。由于我校历史情况等原因，计算机学院及其他学院尚未能开齐计算机所有方向的专业课。因此对某些方向感兴趣的同学可以利用此网站进行补课，以达到查漏补缺之用。 网址为： <https://csdiy.wiki>
 
 请注意，即使是该网站也未能覆盖计算机方向所有的方面，所以还请大家灵活寻找，不要拘泥于单一网站。此外强烈建议低年级同学在多加使用，以打下一个较为牢固的计算机科学基础。
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 常用资源汇总](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti/chang-yong-zi-yuan-hui-zong)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

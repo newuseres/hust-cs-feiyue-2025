@@ -1,21 +1,38 @@
 import { defineConfig } from 'vitepress'
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 
 const docsRoot = path.resolve(process.cwd(), 'docs')
-function pages(directory: string): any[] {
+function pageTitle(relative: string): string {
+  const content = readFileSync(path.join(docsRoot, relative), 'utf8')
+  return content.match(/^title:\s*(.+)$/m)?.[1]?.replace(/^["']|["']$/g, '')
+    || content.match(/^# (.+)$/m)?.[1]
+    || path.basename(relative, '.md')
+}
+
+function pageLink(relative: string): string {
+  return '/' + relative.replace(/index\.md$/, '').replace(/\.md$/, '')
+}
+
+function pages(directory: string, depth = 0): any[] {
   return readdirSync(path.join(docsRoot, directory), { withFileTypes: true }).sort((a,b) => {
     if (a.name === 'index.md') return -1
     if (b.name === 'index.md') return 1
     return a.name.localeCompare(b.name, 'zh-CN', { numeric: true })
   }).flatMap(entry => {
     const relative = `${directory}/${entry.name}`
-    if (entry.isDirectory()) return [{ text: entry.name === 'basics' ? '基本问题' : entry.name === 'writing' ? '文书撰写' : entry.name === '2023' ? '2023 版原文' : entry.name, collapsed: false, items: pages(relative) }]
+    if (entry.isDirectory()) {
+      if (depth >= 1) throw new Error(`侧栏最多支持一层文件夹，请调整目录：${relative}`)
+      const index = `${relative}/index.md`
+      if (!existsSync(path.join(docsRoot, index))) {
+        throw new Error(`侧栏分组缺少首页：${index}，请添加 index.md 并设置标题`)
+      }
+      return [{ text: pageTitle(index), link: pageLink(index), collapsed: false, items: pages(relative, depth + 1) }]
+    }
     if (!entry.name.endsWith('.md')) return []
-    const content = readFileSync(path.join(docsRoot, relative), 'utf8')
-    const title = content.match(/^title:\s*(.+)$/m)?.[1]?.replace(/^["']|["']$/g, '') || content.match(/^# (.+)$/m)?.[1] || entry.name.slice(0,-3)
-    return [{ text: title, link: '/' + relative.replace(/index\.md$/, '').replace(/\.md$/, '') }]
+    if (depth > 0 && entry.name === 'index.md') return []
+    return [{ text: pageTitle(relative), link: pageLink(relative) }]
   })
 }
 

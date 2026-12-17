@@ -1,7 +1,3 @@
-::: info 2023 版历史原文
-来源：[华科 23Fall · 基本问题](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti)。于 2026-12-17 导入，保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
-
 # 基本问题
 
 ## 本章简介
@@ -42,3 +38,7 @@
 | TA            | 助教（Teaching Assistant）                                                                                                     |
 | TOEFL         | 托福考试（the Test of English as a Foreign Language）                                                                            |
 | 文书            | 网申中需要提交的文本材料。包含简历（CV/Resume）和自我陈述（PS/SOP）                                                                                  |
+
+::: info 2023 版历史原文
+来源：[华科 23Fall · 基本问题](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ji-ben-wen-ti)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
+:::

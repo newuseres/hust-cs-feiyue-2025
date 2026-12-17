@@ -9,5 +9,5 @@ docs/.vitepress/dist/
 !.env.example
 hust-cs-feiyue-2023-main/
 *.log
-
+PLAN.md
 data/cases-view.json
