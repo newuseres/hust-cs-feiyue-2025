@@ -5,7 +5,11 @@ import { execFileSync } from 'node:child_process'
 
 const docsRoot = path.resolve(process.cwd(), 'docs')
 function pages(directory: string): any[] {
-  return readdirSync(path.join(docsRoot, directory), { withFileTypes: true }).sort((a,b) => a.name.localeCompare(b.name)).flatMap(entry => {
+  return readdirSync(path.join(docsRoot, directory), { withFileTypes: true }).sort((a,b) => {
+    if (a.name === 'index.md') return -1
+    if (b.name === 'index.md') return 1
+    return a.name.localeCompare(b.name, 'zh-CN', { numeric: true })
+  }).flatMap(entry => {
     const relative = `${directory}/${entry.name}`
     if (entry.isDirectory()) return [{ text: entry.name === 'basics' ? '基本问题' : entry.name === 'writing' ? '文书撰写' : entry.name === '2023' ? '2023 版原文' : entry.name, collapsed: false, items: pages(relative) }]
     if (!entry.name.endsWith('.md')) return []
@@ -56,8 +60,6 @@ export default defineConfig({
         { text: '2025 届申请案例', items: [{ text: '浏览全部案例', link: '/applicants/' }] },
         { text: '个人案例', collapsed: false, items: pages('applicants').filter(item => item.link !== '/applicants/') }
       ],
-      '/overview/': [{ text: '申请概况与当前情况', items: pages('overview') }],
-      '/contribute/': [{ text: '关于与贡献', items: [{ text: '关于', link: '/about/' }, ...pages('contribute')] }],
       '/about/': [{ text: '关于', items: pages('about') }]
     },
     socialLinks: [{ icon: 'github', link: 'https://github.com/newuseres/hust-cs-feiyue-2025' }],

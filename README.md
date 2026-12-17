@@ -62,8 +62,6 @@ VitePress 已设置 `base: '/hust-cs-feiyue-2025/'`。若以后更改仓库名�
 | --- | --- |
 | 2025 案例 | `docs/applicants/2025-021.md`（使用未占用的文件名） |
 | 申请指南 | `docs/guide/文章名.md` |
-| 当前情况 | `docs/overview/文章名.md` |
-| 参与贡献 | `docs/contribute/文章名.md` |
 | 关于手册 | `docs/about/文章名.md` |
 
 侧栏在启动／构建时自动扫描 Markdown，子目录成为分组。新增文件后重新运行 `npm run docs:dev`；推送后 Actions 也会自动生成、构建。无需修改导航配置。
