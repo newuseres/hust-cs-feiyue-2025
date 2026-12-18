@@ -90,7 +90,3 @@
 * UTokyo: <https://www.s.u-tokyo.ac.jp/en/utrip/>
 * Auckland: <https://www.auckland.ac.nz/en/study/study-options/summer-school-2023.html>
 * IST: <https://ist.ac.at/en/education/internships/>
-
-::: info 2023 版历史原文
-来源：[华科 23Fall · 暑期科研](https://hustcsrun.gitbook.io/23fall/hua-zhong-ke-ji-da-xue-ji-suan-ji-lei-fei-yue-shou-ce/ben-xiao-ke-yan-yu-shu-qi-ke-yan/shu-qi-ke-yan)。保留历史表述；考试、申请与政策信息请核实当前要求。原资料版权：Copyright (c) 2023 Naruse Shiroha；[MIT 许可文本](/licenses/2023-MIT.txt)。
-:::
